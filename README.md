@@ -1,22 +1,16 @@
-# Ilya — Full-Stack Developer
+# Hey, I'm Ilya 👋
 
-**TypeScript · React / Next.js · Vue / Nuxt · Node.js / NestJS · Python**
+I'm a full-stack developer based in Phuket, Thailand. For the last two years I've been building web apps for US companies and startups, mostly with TypeScript, React, Vue and Node.js.
 
-Phuket, Thailand (UTC+7) · open to remote work worldwide
-
-Most of my commercial code lives in private company and client repositories, so the contribution graph shows the activity, not the code.
+I like making apps fast on cheap phones and hunting down the bugs nobody else wants to touch.
 
 ## What I've built
 
-- **[LOOP](https://loop.game)** — competitive photo game: web app, Telegram Mini App and Android app (React 19, TypeScript, Vite, Three.js, Capacitor). Initial JS cut from 2–4 MB to ~270 KB, Lighthouse Performance 91.
-- **[EDM Ghost Production](https://edm-ghost-production.com)** — migrated a music marketplace frontend from Nuxt 2 to Nuxt 3 (311 files in 2 weeks) and fixed dozens of legacy bugs.
-- **[D.mon-Music](https://dmon-music.com)** — mixing & mastering studio with a track store, built from scratch (Node.js, Express, MySQL, Redis, Stripe, Docker).
-- **[Scoop For Eggs](https://www.roblox.com/games/139907014806883)** — Roblox tycoon game in strict Luau with server-side anti-cheat and 8 languages.
+- [LOOP](https://loop.game), a photo battle game for web, Telegram and Android
+- [EDM Ghost Production](https://edm-ghost-production.com), a music marketplace I moved from Nuxt 2 to Nuxt 3
+- [D.mon-Music](https://dmon-music.com), a mixing and mastering studio with a track store, built solo
+- [Scoop For Eggs](https://www.roblox.com/games/139907014806883), my own Roblox tycoon game
 
-## Stack
+Most of my code lives in private company repos, so you won't see much of it here. Happy to walk you through it on a call.
 
-TypeScript · JavaScript · Python · React · Next.js · Vue 3 · Nuxt 3 · Node.js · NestJS · Express · PostgreSQL · MySQL · Redis · Docker · Nginx · GitHub Actions
-
-## Contact
-
-Telegram: [@isemdev](https://t.me/isemdev)
+Say hi on [Telegram](https://t.me/isemdev).
